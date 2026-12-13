@@ -1,0 +1,16 @@
+Group,Member,Kind,Via,Enabled,MemberDn,Decision,Reviewer,Justification
+Administrators,Domain Admins,group,,,"CN=Domain Admins,CN=Users,DC=aarlab,DC=test",Keep,it-security-lead,Built-in admin path or named break-glass admin
+Administrators,Enterprise Admins,group,,,"CN=Enterprise Admins,CN=Users,DC=aarlab,DC=test",Keep,it-security-lead,Built-in admin path or named break-glass admin
+Administrators,labadmin,user,,True,"CN=labadmin,CN=Users,DC=aarlab,DC=test",Keep,it-security-lead,Built-in admin path or named break-glass admin
+Administrators,SQL Admins,group,Domain Admins,,"CN=SQL Admins,OU=Corp,DC=aarlab,DC=test",Remove,it-security-lead,No standing admin need; disabled or service account
+Administrators,da.protected,user,Domain Admins,True,"CN=da.protected,OU=Corp,DC=aarlab,DC=test",Keep,it-security-lead,Built-in admin path or named break-glass admin
+Administrators,ex.admin,user,Domain Admins,False,"CN=ex.admin,OU=Corp,DC=aarlab,DC=test",Remove,it-security-lead,No standing admin need; disabled or service account
+Administrators,svc_sql,user,Domain Admins > SQL Admins,True,"CN=svc_sql,OU=Service,OU=Corp,DC=aarlab,DC=test",Remove,it-security-lead,No standing admin need; disabled or service account
+Schema Admins,labadmin,user,,True,"CN=labadmin,CN=Users,DC=aarlab,DC=test",Keep,it-security-lead,Built-in admin path or named break-glass admin
+Enterprise Admins,labadmin,user,,True,"CN=labadmin,CN=Users,DC=aarlab,DC=test",Keep,it-security-lead,Built-in admin path or named break-glass admin
+Domain Admins,SQL Admins,group,,,"CN=SQL Admins,OU=Corp,DC=aarlab,DC=test",Remove,it-security-lead,No standing admin need; disabled or service account
+Domain Admins,da.protected,user,,True,"CN=da.protected,OU=Corp,DC=aarlab,DC=test",Keep,it-security-lead,Built-in admin path or named break-glass admin
+Domain Admins,ex.admin,user,,False,"CN=ex.admin,OU=Corp,DC=aarlab,DC=test",Remove,it-security-lead,No standing admin need; disabled or service account
+Domain Admins,labadmin,user,,True,"CN=labadmin,CN=Users,DC=aarlab,DC=test",Keep,it-security-lead,Built-in admin path or named break-glass admin
+Domain Admins,svc_sql,user,SQL Admins,True,"CN=svc_sql,OU=Service,OU=Corp,DC=aarlab,DC=test",Remove,it-security-lead,No standing admin need; disabled or service account
+Group Policy Creator Owners,labadmin,user,,True,"CN=labadmin,CN=Users,DC=aarlab,DC=test",Keep,it-security-lead,Built-in admin path or named break-glass admin

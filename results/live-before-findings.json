@@ -1,0 +1,167 @@
+[
+  {
+    "Id": "AAR-009",
+    "Severity": "Low",
+    "Object": "labadmin",
+    "Title": "Privileged account can be delegated",
+    "Detail": "Privileged and not marked \"sensitive and cannot be delegated\"",
+    "Cis": "CIS v8 5.4",
+    "Nist": "AC-6(5)",
+    "Attack": "T1558",
+    "Remediation": "Set NOT_DELEGATED or add the account to Protected Users."
+  },
+  {
+    "Id": "AAR-003",
+    "Severity": "Medium",
+    "Object": "svc_sql",
+    "Title": "Password set to never expire",
+    "Detail": "Password never expires (privileged)",
+    "Cis": "CIS WS2022 Benchmark: maximum password age",
+    "Nist": "IA-5(1)",
+    "Attack": "",
+    "Remediation": "Clear the flag, or move service accounts to a group managed service account (gMSA)."
+  },
+  {
+    "Id": "AAR-006",
+    "Severity": "High",
+    "Object": "svc_sql",
+    "Title": "User account with an SPN is Kerberoastable",
+    "Detail": "1 SPN(s) on a user account, e.g. MSSQLSvc/sql01.aarlab.test:1433 (privileged)",
+    "Cis": "CIS v8 5.5",
+    "Nist": "IA-5",
+    "Attack": "T1558.003",
+    "Remediation": "Use a gMSA, or a 25+ character random password with AES-only Kerberos; remove privileged rights."
+  },
+  {
+    "Id": "AAR-009",
+    "Severity": "Low",
+    "Object": "svc_sql",
+    "Title": "Privileged account can be delegated",
+    "Detail": "Privileged and not marked \"sensitive and cannot be delegated\"",
+    "Cis": "CIS v8 5.4",
+    "Nist": "AC-6(5)",
+    "Attack": "T1558",
+    "Remediation": "Set NOT_DELEGATED or add the account to Protected Users."
+  },
+  {
+    "Id": "AAR-006",
+    "Severity": "Medium",
+    "Object": "svc_web",
+    "Title": "User account with an SPN is Kerberoastable",
+    "Detail": "1 SPN(s) on a user account, e.g. HTTP/web01.aarlab.test",
+    "Cis": "CIS v8 5.5",
+    "Nist": "IA-5",
+    "Attack": "T1558.003",
+    "Remediation": "Use a gMSA, or a 25+ character random password with AES-only Kerberos; remove privileged rights."
+  },
+  {
+    "Id": "AAR-007",
+    "Severity": "High",
+    "Object": "eve.asrep",
+    "Title": "Kerberos pre-authentication disabled (AS-REP roastable)",
+    "Detail": "Pre-authentication not required",
+    "Cis": "CIS v8 5.2",
+    "Nist": "IA-2",
+    "Attack": "T1558.004",
+    "Remediation": "Re-enable Kerberos pre-authentication."
+  },
+  {
+    "Id": "AAR-004",
+    "Severity": "High",
+    "Object": "frank.nopwd",
+    "Title": "Account allowed to have an empty password (PASSWD_NOTREQD)",
+    "Detail": "PASSWD_NOTREQD is set",
+    "Cis": "CIS v8 5.2",
+    "Nist": "IA-5",
+    "Attack": "T1078.002",
+    "Remediation": "Clear PASSWD_NOTREQD and set a strong password."
+  },
+  {
+    "Id": "AAR-005",
+    "Severity": "High",
+    "Object": "gina.revenc",
+    "Title": "Password stored with reversible encryption",
+    "Detail": "Reversible encryption enabled",
+    "Cis": "CIS WS2022 Benchmark: reversible encryption",
+    "Nist": "IA-5(1)",
+    "Attack": "T1003",
+    "Remediation": "Clear the flag and reset the password so no reversible copy remains."
+  },
+  {
+    "Id": "AAR-010",
+    "Severity": "Low",
+    "Object": "old.admin",
+    "Title": "Orphaned adminCount=1 outside privileged groups",
+    "Detail": "adminCount=1 but no privileged membership; ACL inheritance likely still blocked",
+    "Cis": "CIS v8 6.2",
+    "Nist": "AC-6",
+    "Attack": "",
+    "Remediation": "Clear adminCount and re-enable inheritance on the object."
+  },
+  {
+    "Id": "AAR-015",
+    "Severity": "High",
+    "Object": "helpdesk1",
+    "Title": "Description field appears to contain a password",
+    "Detail": "Description matches a password pattern (value withheld)",
+    "Cis": "CIS v8 3.3",
+    "Nist": "IA-5",
+    "Attack": "T1552",
+    "Remediation": "Remove the text, rotate the password, and check who could read the attribute."
+  },
+  {
+    "Id": "AAR-016",
+    "Severity": "Low",
+    "Object": "ex.admin",
+    "Title": "Disabled account still in a privileged group",
+    "Detail": "Disabled but still a member of a privileged group",
+    "Cis": "CIS v8 6.2",
+    "Nist": "AC-2",
+    "Attack": "",
+    "Remediation": "Remove the disabled account from privileged groups."
+  },
+  {
+    "Id": "AAR-011",
+    "Severity": "High",
+    "Object": "APP01",
+    "Title": "Unconstrained Kerberos delegation outside domain controllers",
+    "Detail": "Computer trusted for unconstrained delegation",
+    "Cis": "CIS v8 4.1",
+    "Nist": "AC-6",
+    "Attack": "T1558",
+    "Remediation": "Remove unconstrained delegation; use constrained or resource-based delegation."
+  },
+  {
+    "Id": "AAR-008",
+    "Severity": "Medium",
+    "Object": "svc_sql",
+    "Title": "Privilege granted through a non-privileged nested group",
+    "Detail": "Administrators via Domain Admins > SQL Admins",
+    "Cis": "CIS v8 5.4, 6.8",
+    "Nist": "AC-6(5)",
+    "Attack": "T1078.002",
+    "Remediation": "Grant privilege by direct, reviewed membership; remove the nesting."
+  },
+  {
+    "Id": "AAR-008",
+    "Severity": "Medium",
+    "Object": "svc_sql",
+    "Title": "Privilege granted through a non-privileged nested group",
+    "Detail": "Domain Admins via SQL Admins",
+    "Cis": "CIS v8 5.4, 6.8",
+    "Nist": "AC-6(5)",
+    "Attack": "T1078.002",
+    "Remediation": "Grant privilege by direct, reviewed membership; remove the nesting."
+  },
+  {
+    "Id": "AAR-012",
+    "Severity": "High",
+    "Object": "aarlab.test",
+    "Title": "Domain password or lockout policy below benchmark",
+    "Detail": "minimum length 7 (< 14); account lockout disabled (threshold 0)",
+    "Cis": "CIS WS2022 Benchmark 1.1, 1.2",
+    "Nist": "IA-5(1), AC-7",
+    "Attack": "T1110",
+    "Remediation": "Update the Default Domain Policy (or a fine-grained password policy) to the benchmark values."
+  }
+]

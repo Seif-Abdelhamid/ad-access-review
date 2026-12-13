@@ -1,0 +1,16 @@
+# Runs the module on the DC (Run Command executes this in Windows PowerShell 5.1; the audit itself runs in pwsh 7).
+$ErrorActionPreference = 'Stop'
+$pwsh = 'C:\pwsh7\pwsh.exe'
+if (-not (Test-Path $pwsh)) {
+    [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
+    $rel = Invoke-RestMethod 'https://api.github.com/repos/PowerShell/PowerShell/releases/latest' -UseBasicParsing
+    $asset = $rel.assets | Where-Object { $_.name -like 'PowerShell-*-win-x64.zip' } | Select-Object -First 1
+    Invoke-WebRequest $asset.browser_download_url -OutFile C:\pwsh7.zip -UseBasicParsing
+    Expand-Archive C:\pwsh7.zip -DestinationPath C:\pwsh7 -Force
+}
+New-Item -ItemType Directory -Force C:\aar\AdAccessReview | Out-Null
+[IO.File]::WriteAllBytes('C:\aar\AdAccessReview\AdAccessReview.psm1', [Convert]::FromBase64String('__PSM1__'))
+[IO.File]::WriteAllBytes('C:\aar\AdAccessReview\AdAccessReview.psd1', [Convert]::FromBase64String('__PSD1__'))
+if ('__REVIEW__') { [IO.File]::WriteAllBytes('C:\aar\review-completed.csv', [Convert]::FromBase64String('__REVIEW__')) }
+$review = if ('__REVIEW__') { "-ReviewPath C:\aar\review-completed.csv" } else { '' }
+& $pwsh -NoProfile -Command "Import-Module C:\aar\AdAccessReview\AdAccessReview.psd1; `$r = Invoke-AdAccessReview -OutDir C:\aar\__PHASE__ $review; 'findings: ' + `$r.Findings.Count"

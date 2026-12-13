@@ -1,0 +1,24 @@
+[
+  {
+    "Id": "AAR-006",
+    "Severity": "Medium",
+    "Object": "svc_sql",
+    "Title": "User account with an SPN is Kerberoastable",
+    "Detail": "1 SPN(s) on a user account, e.g. MSSQLSvc/sql01.aarlab.test:1433",
+    "Cis": "CIS v8 5.5",
+    "Nist": "IA-5",
+    "Attack": "T1558.003",
+    "Remediation": "Use a gMSA, or a 25+ character random password with AES-only Kerberos; remove privileged rights."
+  },
+  {
+    "Id": "AAR-006",
+    "Severity": "Medium",
+    "Object": "svc_web",
+    "Title": "User account with an SPN is Kerberoastable",
+    "Detail": "1 SPN(s) on a user account, e.g. HTTP/web01.aarlab.test",
+    "Cis": "CIS v8 5.5",
+    "Nist": "IA-5",
+    "Attack": "T1558.003",
+    "Remediation": "Use a gMSA, or a 25+ character random password with AES-only Kerberos; remove privileged rights."
+  }
+]

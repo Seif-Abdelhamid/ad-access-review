@@ -1,0 +1,328 @@
+{
+ "Domain": {
+  "Name": "lab.example",
+  "Dn": "DC=lab,DC=example",
+  "Sid": "S-1-5-21-1000-2000-3000",
+  "CollectedAt": "2026-12-01T00:00:00Z",
+  "Policy": {
+   "MinPwdLength": 7,
+   "PwdHistoryLength": 24,
+   "MaxPwdAgeDays": 42,
+   "LockoutThreshold": 0
+  },
+  "KrbtgtPwdLastSet": "2025-01-01T00:00:00Z"
+ },
+ "Users": [
+  {
+   "SamAccountName": "Administrator",
+   "Dn": "CN=Administrator,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-500",
+   "Uac": 66048,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "krbtgt",
+   "Dn": "CN=krbtgt,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-502",
+   "Uac": 514,
+   "PrimaryGroupId": 513,
+   "LastLogon": null,
+   "PwdLastSet": "2025-01-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "Guest",
+   "Dn": "CN=Guest,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-501",
+   "Uac": 514,
+   "PrimaryGroupId": 513,
+   "LastLogon": null,
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "alice",
+   "Dn": "CN=alice,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1101",
+   "Uac": 512,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "bob.stale",
+   "Dn": "CN=bob.stale,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1102",
+   "Uac": 512,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-08-01T00:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "carol.new",
+   "Dn": "CN=carol.new,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1103",
+   "Uac": 512,
+   "PrimaryGroupId": 513,
+   "LastLogon": null,
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2026-11-25T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "dave.never",
+   "Dn": "CN=dave.never,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1104",
+   "Uac": 512,
+   "PrimaryGroupId": 513,
+   "LastLogon": null,
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2026-06-01T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "svc_sql",
+   "Dn": "CN=svc_sql,OU=Service,OU=Corp,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1110",
+   "Uac": 66048,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [
+    "MSSQLSvc/sql01.lab.example:1433"
+   ],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "eve.asrep",
+   "Dn": "CN=eve.asrep,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1111",
+   "Uac": 4194816,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "frank.nopwd",
+   "Dn": "CN=frank.nopwd,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1112",
+   "Uac": 544,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "gina.revenc",
+   "Dn": "CN=gina.revenc,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1113",
+   "Uac": 640,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "old.admin",
+   "Dn": "CN=old.admin,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1114",
+   "Uac": 512,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 1,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "helpdesk1",
+   "Dn": "CN=helpdesk1,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1115",
+   "Uac": 512,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": "Temp password: Winter2026!"
+  },
+  {
+   "SamAccountName": "ex.admin",
+   "Dn": "CN=ex.admin,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1116",
+   "Uac": 514,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "da.protected",
+   "Dn": "CN=da.protected,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1117",
+   "Uac": 1049088,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "prim.da",
+   "Dn": "CN=prim.da,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1118",
+   "Uac": 1049088,
+   "PrimaryGroupId": 512,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [],
+   "AdminCount": 0,
+   "Description": ""
+  },
+  {
+   "SamAccountName": "svc_web",
+   "Dn": "CN=svc_web,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1119",
+   "Uac": 512,
+   "PrimaryGroupId": 513,
+   "LastLogon": "2026-11-28T09:00:00Z",
+   "PwdLastSet": "2026-06-01T00:00:00Z",
+   "WhenCreated": "2025-01-10T00:00:00Z",
+   "Spns": [
+    "HTTP/web01.lab.example"
+   ],
+   "AdminCount": 0,
+   "Description": "Web app pool; password rotation handled by IT"
+  }
+ ],
+ "Computers": [
+  {
+   "Name": "DC01",
+   "Dn": "CN=DC01,OU=Domain Controllers,DC=lab,DC=example",
+   "Uac": 532480,
+   "OperatingSystem": "Windows Server 2022 Datacenter",
+   "LastLogon": "2026-11-30T00:00:00Z",
+   "WhenCreated": "2025-01-01T00:00:00Z"
+  },
+  {
+   "Name": "APP01",
+   "Dn": "CN=APP01,CN=Computers,DC=lab,DC=example",
+   "Uac": 528384,
+   "OperatingSystem": "Windows Server 2019 Standard",
+   "LastLogon": "2026-11-29T00:00:00Z",
+   "WhenCreated": "2025-02-01T00:00:00Z"
+  },
+  {
+   "Name": "OLDPC",
+   "Dn": "CN=OLDPC,CN=Computers,DC=lab,DC=example",
+   "Uac": 4096,
+   "OperatingSystem": "Windows 10 Pro",
+   "LastLogon": "2026-01-01T00:00:00Z",
+   "WhenCreated": "2024-03-01T00:00:00Z"
+  }
+ ],
+ "Groups": [
+  {
+   "Name": "Domain Admins",
+   "Dn": "CN=Domain Admins,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-512",
+   "Members": [
+    "CN=Administrator,CN=Users,DC=lab,DC=example",
+    "CN=SQL Admins,CN=Users,DC=lab,DC=example",
+    "CN=ex.admin,CN=Users,DC=lab,DC=example",
+    "CN=da.protected,CN=Users,DC=lab,DC=example"
+   ]
+  },
+  {
+   "Name": "Administrators",
+   "Dn": "CN=Administrators,CN=Builtin,DC=lab,DC=example",
+   "Sid": "S-1-5-32-544",
+   "Members": [
+    "CN=Domain Admins,CN=Users,DC=lab,DC=example",
+    "CN=Enterprise Admins,CN=Users,DC=lab,DC=example",
+    "CN=Administrator,CN=Users,DC=lab,DC=example"
+   ]
+  },
+  {
+   "Name": "Enterprise Admins",
+   "Dn": "CN=Enterprise Admins,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-519",
+   "Members": [
+    "CN=Administrator,CN=Users,DC=lab,DC=example"
+   ]
+  },
+  {
+   "Name": "SQL Admins",
+   "Dn": "CN=SQL Admins,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1120",
+   "Members": [
+    "CN=svc_sql,OU=Service,OU=Corp,DC=lab,DC=example",
+    "CN=DBA Leads,CN=Users,DC=lab,DC=example"
+   ]
+  },
+  {
+   "Name": "DBA Leads",
+   "Dn": "CN=DBA Leads,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1121",
+   "Members": [
+    "CN=SQL Admins,CN=Users,DC=lab,DC=example"
+   ]
+  },
+  {
+   "Name": "Domain Users",
+   "Dn": "CN=Domain Users,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-513",
+   "Members": []
+  },
+  {
+   "Name": "DnsAdmins",
+   "Dn": "CN=DnsAdmins,CN=Users,DC=lab,DC=example",
+   "Sid": "S-1-5-21-1000-2000-3000-1130",
+   "Members": []
+  }
+ ]
+}
